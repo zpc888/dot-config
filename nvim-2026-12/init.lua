@@ -1,0 +1,8 @@
+require("options")
+require("keybinds")
+require("lsp")
+require("colorscheme")
+-- require("oil_setup")
+require("find")
+require("grep")
+require("config_lazy")
